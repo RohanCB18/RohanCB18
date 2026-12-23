@@ -15,7 +15,7 @@
 ## 👋 About me
 
 - 🎓 3rd-year **Computer Science & Engineering** student at **RV College of Engineering**, Bengaluru
-- 🔭 Currently building **[Munshi](https://github.com/RohanCB18/agenticai-project)**, a voice-first AI bookkeeper for Indian shops
+- 🔭 Currently building **[Munshi](https://github.com/RohanCB18/munshi-ai)**, a voice-first AI bookkeeper for Indian shops
 - 🧪 Getting hands-on with **LLM fine-tuning** and **LLM optimization techniques**
 - 💡 Into **backend & distributed systems**, **AI agents & LLM apps**, and **ML & deep learning**
 - 🤝 Open to **Summer 2027 internships**, **short internships / freelance work**, and **open-source collaboration**
@@ -30,7 +30,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧾 <a href="https://github.com/RohanCB18/agenticai-project">Munshi</a></h3>
+      <h3>🧾 <a href="https://github.com/RohanCB18/munshi-ai">Munshi</a></h3>
       A voice-first AI bookkeeper for Indian shops. Owners speak in Kannada, Hindi, Tamil or Bengali, and a team of agent "desks" keeps the khata, collects udhaar over UPI, manages stock, pays suppliers and handles GST. No rupee moves without the owner's "haan".
       <br/><br/>
       <b>Highlights:</b> multi-agent orchestration · Telegram + web chat · MCP server · hybrid RAG over GST notifications · durable workflows
@@ -55,7 +55,7 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🔐 <a href="https://github.com/RohanCB18/DBMS">ZK-TemporalDB</a></h3>
+      <h3>🔐 <a href="https://github.com/RohanCB18/zk-temporal-db">ZK-TemporalDB</a></h3>
       Git for databases, with cryptographic proof. You can commit, diff, branch, time-travel and restore a multi-database system, then prove to an outsider what a past record said without revealing anything else.
       <br/><br/>
       <b>Highlights:</b> Poseidon Merkle trees · Groth16 zero-knowledge proofs checked in the browser · hash-chained audit log · fraud-ring graph analytics
@@ -67,7 +67,7 @@
       <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
     </td>
     <td width="50%" valign="top">
-      <h3>👥 <a href="https://github.com/RohanCB18/IOT_EL">CrowdFlow Edge</a></h3>
+      <h3>👥 <a href="https://github.com/RohanCB18/crowdflow-edge">CrowdFlow Edge</a></h3>
       Real-time crowd density and flow monitoring at the edge. A Raspberry Pi watches a camera feed, works out crowding risk, and triggers on-site alerts over MQTT.
       <br/><br/>
       <b>Highlights:</b> YOLOv8n on NCNN · DBSCAN crowd clustering · optical-flow motion analysis · MQTT to ESP32 alerts
