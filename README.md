@@ -83,11 +83,9 @@
 ## 📊 GitHub stats
 
 <div align="center">
-  <!-- STATS-CARDS: shown once the GH_STATS_TOKEN secret is set
   <img src="./profile/stats.svg" height="170" alt="GitHub stats" />
   <img src="./profile/top-langs.svg" height="170" alt="Top languages" />
   <br/>
-  -->
   <img src="https://streak-stats.demolab.com?user=RohanCB18&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
 </div>
 
