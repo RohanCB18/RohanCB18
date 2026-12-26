@@ -14,18 +14,12 @@
 
 ## 👋 About me
 
-I'm a 3rd-year CS student at **RV College of Engineering, Bengaluru** who likes building systems that hold up in the real world: backends that scale, AI agents that act safely, and models that run lean.
+I'm a 3rd-year Computer Science student at **RV College of Engineering, Bengaluru**. I like building systems that hold up in the real world: backends that scale, AI agents that act safely, and models that run lean.
 
-```ts
-const rohan = {
-  studying:   "B.E. Computer Science & Engineering @ RVCE",
-  building:   "Munshi, a voice-first AI bookkeeper for Indian shops",
-  learning:   ["LLM fine-tuning", "LLM optimization techniques"],
-  interests:  ["Backend & distributed systems", "AI agents & LLM apps", "ML & deep learning"],
-  openTo:     ["Summer 2027 internships", "Short internships / freelance", "Open-source collaboration"],
-  reachMe:    "linkedin.com/in/rohan-bharadwaj-2b11a8330",
-};
-```
+- 🧪 Currently getting hands-on with **LLM fine-tuning** and **LLM optimization techniques**
+- 💡 Into **backend & distributed systems**, **AI agents & LLM apps**, and **ML & deep learning**
+- 🤝 Open to **Summer 2027 internships**, **short internships / freelance work**, and **open-source collaboration**
+- 📫 The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/rohan-bharadwaj-2b11a8330/)
 
 <br/>
 
