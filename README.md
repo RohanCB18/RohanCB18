@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4261,100:7aa2f7&height=210&section=header&text=Rohan%20Bharadwaj&fontSize=52&fontColor=ffffff&fontAlignY=36&desc=Debugging%20my%20way%20to%20better%20software.&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Rohan Bharadwaj — Debugging my way to better software." />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1b27,50:3b4261,100:7aa2f7&height=230&section=header&text=Rohan%20Bharadwaj&fontSize=56&fontColor=ffffff&fontAlignY=35&desc=Debugging%20my%20way%20to%20better%20software.&descSize=22&descAlignY=57&animation=fadeIn" width="100%" alt="Rohan Bharadwaj — Debugging my way to better software." />
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=620&lines=Backend+%26+distributed+systems;AI+agents+%26+LLM+apps;LLM+fine-tuning+%26+optimization;3rd-year+CSE+%40+RVCE%2C+Bengaluru" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=700&height=45&lines=Backend+%26+distributed+systems;AI+agents+%26+LLM+apps;LLM+fine-tuning+%26+optimization;3rd-year+CSE+%40+RVCE%2C+Bengaluru" alt="Typing SVG" /></a>
 
 <p>
   <a href="https://www.linkedin.com/in/rohan-bharadwaj-2b11a8330/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
@@ -14,31 +14,33 @@
 
 ## 👋 About me
 
-- 🎓 3rd-year **Computer Science & Engineering** student at **RV College of Engineering**, Bengaluru
-- 🔭 Currently building **[Munshi](https://github.com/RohanCB18/munshi-ai)**, a voice-first AI bookkeeper for Indian shops
-- 🧪 Getting hands-on with **LLM fine-tuning** and **LLM optimization techniques**
-- 💡 Into **backend & distributed systems**, **AI agents & LLM apps**, and **ML & deep learning**
-- 🤝 Open to **Summer 2027 internships**, **short internships / freelance work**, and **open-source collaboration**
-- 📫 The quickest way to reach me is [LinkedIn](https://www.linkedin.com/in/rohan-bharadwaj-2b11a8330/)
+I'm a 3rd-year CS student at **RV College of Engineering, Bengaluru** who likes building systems that hold up in the real world: backends that scale, AI agents that act safely, and models that run lean.
+
+```ts
+const rohan = {
+  studying:   "B.E. Computer Science & Engineering @ RVCE",
+  building:   "Munshi, a voice-first AI bookkeeper for Indian shops",
+  learning:   ["LLM fine-tuning", "LLM optimization techniques"],
+  interests:  ["Backend & distributed systems", "AI agents & LLM apps", "ML & deep learning"],
+  openTo:     ["Summer 2027 internships", "Short internships / freelance", "Open-source collaboration"],
+  reachMe:    "linkedin.com/in/rohan-bharadwaj-2b11a8330",
+};
+```
+
+<br/>
 
 ## 🛠️ Tech stack
 
-<div align="center">
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,py,cpp,c,ts,pytorch,tensorflow,sklearn,opencv&perline=9" alt="Java, Python, C++, C, TypeScript, PyTorch, TensorFlow, scikit-learn, OpenCV" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,fastapi,postgres,redis,supabase,aws&perline=9" alt="React, Next.js, Node.js, Tailwind CSS, FastAPI, PostgreSQL, Redis, Supabase, AWS" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=vercel,docker,nginx,linux,git,vitest&perline=9" alt="Vercel, Docker, NGINX, Linux, Git, Vitest" />
+</p>
 
-<b>Languages</b><br/>
-<img src="https://skillicons.dev/icons?i=java,py,cpp,c,ts&perline=10" alt="Java, Python, C++, C, TypeScript" />
-<br/><br/>
-<b>ML &amp; Deep Learning</b><br/>
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&perline=10" alt="PyTorch, TensorFlow, scikit-learn, OpenCV" />
-<br/><br/>
-<b>Web &amp; Backend</b><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,tailwind,fastapi&perline=10" alt="React, Next.js, Node.js, Tailwind CSS, FastAPI" />
-<br/><br/>
-<b>Data, Cloud &amp; DevOps</b><br/>
-<img src="https://skillicons.dev/icons?i=postgres,redis,supabase,aws,vercel,docker,nginx,linux,git,vitest&perline=10" alt="PostgreSQL, Redis, Supabase, AWS, Vercel, Docker, NGINX, Linux, Git, Vitest" />
-
-</div>
-
+<details>
+<summary><b>See full toolkit</b></summary>
 <br/>
 
 | | |
@@ -49,6 +51,10 @@
 | 🗄️ **Data & cloud** | SQL · PostgreSQL · pgvector · Row-Level Security · Redis · Supabase · AWS (EC2, RDS) · Vercel · Vercel Sandbox · Durable Workflows · Cron Jobs |
 | 🛠️ **DevOps & tooling** | Linux · Docker · NGINX · Git · Turborepo · OpenTelemetry · Playwright · Vitest · Streamlit · Jupyter Notebook · 21st.dev |
 | 📚 **CS fundamentals** | Data Structures & Algorithms · Competitive Programming · Operating Systems · Computer Networks · Blockchain Fundamentals |
+
+</details>
+
+<br/>
 
 ## 🚀 Featured projects
 
@@ -105,14 +111,19 @@
   </tr>
 </table>
 
+<br/>
+
 ## 📊 GitHub stats
 
-<div align="center">
-  <img src="./profile/stats.svg" height="170" alt="GitHub stats" />
-  <img src="./profile/top-langs.svg" height="170" alt="Top languages" />
-  <br/>
-  <img src="https://streak-stats.demolab.com?user=RohanCB18&theme=tokyonight&hide_border=true" height="170" alt="GitHub streak" />
-</div>
+<p align="center">
+  <img src="./profile/stats.svg" height="165" alt="GitHub stats" />&nbsp;
+  <img src="./profile/top-langs.svg" height="165" alt="Top languages" />
+</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=RohanCB18&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D" height="165" alt="GitHub streak" />
+</p>
+
+<br/>
 
 ## 🐍 Contribution snake
 
